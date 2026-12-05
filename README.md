@@ -28,10 +28,12 @@ I am an independent application creator transitioning into technology, exploring
 | [The Hidden Atlas](https://github.com/Foxroar/the-hidden-atlas) | Historical architecture and geographic exploration |
 | [RESONANCE](https://github.com/Foxroar/RESONANCE) | Audio-reactive geometry and generative visuals |
 | [Celestial Architecture](https://github.com/Foxroar/CELESTIAL-ARCHITECTURE-APP) | Natal chart visualization and symbolic exploration |
-| [SYNERGY](https://github.com/Foxroar/SYNERGY) | Sacred geometry drawing and education |
+| [FORMA SACRA](https://github.com/Foxroar/Forma-Sacra) | Precision sacred geometry drawing, interactive constructions, and guided lessons |
 | LOCALS (private development) | Personalized community discovery and independent business exploration |
 
 Projects are at varying stages of development. See individual repositories for implementation details and limitations.
+
+Earlier geometry renditions are preserved separately. [SYNERGY](https://github.com/Foxroar/SYNERGY) is an early version, not the active FORMA SACRA app.
 
 ## Development philosophy
 
